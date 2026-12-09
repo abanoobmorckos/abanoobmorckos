@@ -3,15 +3,22 @@
 Data Analyst | SQL · Python · Statistics | AI Automation
 
 I turn raw data into clear answers with SQL and Python, and I build small automations with local LLMs.
-Computer Science graduate (AI department) based in Egypt, open to roles in Egypt, the UAE, Cyprus and remote.
+Computer Science graduate (AI department) with a Diploma in AI & Machine Learning, based in Cyprus and open to roles in Cyprus, the UAE, Egypt and remote.
 
 ### Skills
 
 - **Data:** SQL (SQLite, MySQL), Python (pandas, NumPy), statistics (chi-square, Mann-Whitney, confidence intervals)
 - **Visualization:** Power BI, Matplotlib, Seaborn, Plotly, Streamlit dashboards
-- **Machine learning:** scikit-learn (logistic regression, random forest, cross-validation)
+- **Machine learning:** scikit-learn (logistic regression, random forest, cross-validation), TensorFlow / Keras (CNNs, transfer learning)
 - **Automation and AI:** REST APIs, Gmail API, Telegram Bot API, local LLMs with Ollama; learning n8n
 - **Tools:** Git and GitHub, Linux
+
+### Experience
+
+**Data Analyst & AI Engineer**, Al Nile Contracting Company, Egypt (Jan 2024 – Jun 2025)
+- Extracted and analyzed operational and financial project data with SQL.
+- Built dashboards and visual reports to track project performance (KPIs) for project managers and leadership.
+- Supported automation and AI-based analysis tasks.
 
 ### Projects
 
@@ -30,6 +37,15 @@ Computer Science graduate (AI department) based in Egypt, open to roles in Egypt
 **[AI Job Hunter](https://github.com/abanoobmorckos/AI-Job-Hunter)**: a personal pipeline that collects job postings, scores them against my profile, analyzes the best ones with a local LLM and sends matches to Telegram.
 *Tech:* Python, SQLite, public job APIs, Gmail API, Ollama (Llama 3.2), Telegram Bot API.
 *Result:* runs every hour on a modest laptop (GTX 960M) with no paid APIs.
+
+**[Brain Tumor MRI Classification](https://github.com/abanoobmorckos/Brain-Tumor-MRI-Classification)**: deep-learning image classifier for 4 classes of brain MRI scans.
+*Tech:* TensorFlow / Keras, transfer learning (EfficientNetB0, ResNet50, DenseNet121, MobileNetV2).
+
+### Education and languages
+
+- BSc Computer Science, AI department
+- Diploma in Artificial Intelligence & Machine Learning, supported by the Egyptian Ministry of Communications
+- Arabic (native), English (fluent)
 
 ### Contact
 
