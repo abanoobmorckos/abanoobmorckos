@@ -8,7 +8,7 @@ Computer Science graduate (AI department) based in Egypt, open to roles in Egypt
 ### Skills
 
 - **Data:** SQL (SQLite, MySQL), Python (pandas, NumPy), statistics (chi-square, Mann-Whitney, confidence intervals)
-- **Visualization:** Matplotlib, Seaborn, Plotly, Streamlit dashboards
+- **Visualization:** Power BI, Matplotlib, Seaborn, Plotly, Streamlit dashboards
 - **Machine learning:** scikit-learn (logistic regression, random forest, cross-validation)
 - **Automation and AI:** REST APIs, Gmail API, Telegram Bot API, local LLMs with Ollama; learning n8n
 - **Tools:** Git and GitHub, Linux
