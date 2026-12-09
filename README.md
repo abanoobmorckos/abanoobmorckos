@@ -33,4 +33,4 @@ Computer Science graduate (AI department) based in Egypt, open to roles in Egypt
 
 ### Contact
 
-[LinkedIn]([LINKEDIN_URL])
+[LinkedIn](https://www.linkedin.com/in/abanoob-morckos-07a76b24b/)
