@@ -15,10 +15,10 @@ Computer Science graduate (AI department) with a Diploma in AI & Machine Learnin
 
 ### Experience
 
-**Data Analyst & AI Engineer**, Al Nile Contracting Company, Egypt (Jan 2024 – Jun 2025)
-- Extracted and analyzed operational and financial project data with SQL.
-- Built dashboards and visual reports to track project performance (KPIs) for project managers and leadership.
-- Supported automation and AI-based analysis tasks.
+**Data Analyst**, Wadi El Nile Company, Egypt (Oct 2024 – Mar 2026)
+- Extracted, cleaned and analyzed financial and operational data with SQL.
+- Prepared financial reports, dashboards and KPIs: revenue, costs, profit margins and cash flow.
+- Supported budgeting, forecasting and actual-versus-budget analysis.
 
 ### Projects
 
@@ -43,7 +43,7 @@ Computer Science graduate (AI department) with a Diploma in AI & Machine Learnin
 
 ### Education and languages
 
-- BSc Computer Science, AI department
+- BSc Computer Science, AI department, Thebes Academy, 2022
 - Diploma in Artificial Intelligence & Machine Learning, supported by the Egyptian Ministry of Communications
 - Arabic (native), English (fluent)
 
