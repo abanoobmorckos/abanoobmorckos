@@ -16,9 +16,9 @@ Computer Science graduate (AI department) with a Diploma in AI & Machine Learnin
 ### Experience
 
 **Data Analyst**, Wadi El Nile Company, Egypt (Oct 2024 – Mar 2026)
-- Extracted, cleaned and analyzed financial and operational data with SQL.
-- Prepared financial reports, dashboards and KPIs in Power BI: revenue, costs, profit margins and cash flow.
-- Supported budgeting, forecasting and actual-versus-budget analysis.
+- Extracted and analyzed operational and financial data with SQL.
+- Built dashboards and visual reports in Power BI to track performance metrics (KPIs).
+- Provided data-driven insights to support managers and senior leadership.
 
 ### Projects
 
