@@ -3,7 +3,7 @@
 Data Analyst | SQL · Python · Statistics | AI Automation
 
 I turn raw data into clear answers with SQL and Python, and I build small automations with local LLMs.
-Computer Science graduate (AI department) with a Diploma in AI & Machine Learning, based in Cyprus and open to roles in Cyprus, the UAE, Egypt and remote.
+Computer Science graduate (AI department) with a Data Science and AI Diploma, based in Cyprus and open to roles in Cyprus, the UAE, Egypt and remote.
 
 ### Skills
 
@@ -44,7 +44,7 @@ Computer Science graduate (AI department) with a Diploma in AI & Machine Learnin
 ### Education and languages
 
 - BSc Computer Science, AI department, Thebes Academy, 2022
-- Diploma in Artificial Intelligence & Machine Learning, supported by the Egyptian Ministry of Communications
+- Data Science and AI Diploma, AMIT Learning, 2026 (grade 95%), supported by the Egyptian Ministry of Communications
 - Arabic (native), English (fluent)
 
 ### Contact
