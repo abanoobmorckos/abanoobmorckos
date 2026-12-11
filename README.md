@@ -40,6 +40,7 @@ Computer Science graduate (AI department) with a Data Science and AI Diploma, ba
 
 **[Brain Tumor MRI Classification](https://github.com/abanoobmorckos/Brain-Tumor-MRI-Classification)**: deep-learning image classifier for 4 classes of brain MRI scans.
 *Tech:* TensorFlow / Keras, transfer learning (EfficientNetB0, ResNet50, DenseNet121, MobileNetV2).
+*Live demo:* [try the app](https://brain-tumor-mri-classification-eet9njtaenis2sl4pguuux.streamlit.app/) (a learning project, not for medical diagnosis).
 
 ### Education and languages
 
